@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>مدرسة قرية 7 الابتدائية</title>
+    <meta
+      name="description"
+      content="الموقع الرسمي لمدرسة قرية 7 الابتدائية: الأخبار، هيئة التدريس، نتيجة الامتحانات، وصحيفة الحالة."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-top">
+        <button type="button" id="brand" class="brand">مدرسة قرية 7 الابتدائية</button>
+        <p id="header-contact" class="header-contact"></p>
+      </div>
+      <nav class="wrap tabs" aria-label="أقسام الموقع" id="tabs"></nav>
+    </header>
+
+    <main class="wrap main" id="main">
+      <p class="loading" id="loading">جارٍ تحميل بيانات المدرسة…</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap" id="footer"></div>
+    </footer>
+
+    <div id="notice" class="notice" hidden></div>
+    <script src="./app.js"></script>
+  </body>
+</html>

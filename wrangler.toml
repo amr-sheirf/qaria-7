@@ -1,0 +1,26 @@
+# موقع مدرسة قرية 7 الابتدائية — إعدادات Cloudflare Workers
+name = "qaria-7"
+main = "src/index.ts"
+compatibility_date = "2025-03-25"
+
+# الملفات الثابتة (الواجهة) داخل public/ وتُقدَّم مع الـ Worker نفسه.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# قاعدة بيانات D1 — أنشئها أولاً:  npx wrangler d1 create qaria7-db
+# ثم ضع الـ id الذي يظهر لك مكان القيمة بالأسفل.
+[[d1_databases]]
+binding = "DB"
+database_name = "qaria7-db"
+database_id = "PUT_YOUR_D1_DATABASE_ID_HERE"
+
+# المتغيرات غير السرية (معرّفات ملفات Google العامة للمدرسة).
+[vars]
+GOOGLE_SPREADSHEET_ID = "1DQq-4RNSpyegvlZ_qpxYenSQqYGJBVrEaVH5xojsIRU"
+GOOGLE_DRIVE_FOLDER_ID = "1TVg5Q9fSMwZiGnVlEtZ4CaiumH3wDq3E"
+
+# الأسرار — لا تُكتب هنا أبداً، تُضبط بالأوامر:
+#   npx wrangler secret put ADMIN_PASSWORD
+#   npx wrangler secret put GOOGLE_SERVICE_ACCOUNT_JSON
+# (محتوى ملف JSON الخاص بحساب خدمة Google كاملاً في السطر الثاني)
