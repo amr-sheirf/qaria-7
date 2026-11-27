@@ -13,7 +13,7 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "qaria7-db"
-database_id = "PUT_YOUR_D1_DATABASE_ID_HERE"
+database_id = "f3e78fdb-1375-4fe9-9331-99a568e00c83"
 
 # المتغيرات غير السرية (معرّفات ملفات Google العامة للمدرسة).
 [vars]
